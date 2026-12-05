@@ -22,6 +22,54 @@ LOG = logging.getLogger(__name__)
 # Initialize Gemini client
 client = genai.Client(api_key=os.getenv("GOOGLE_API_KEY"))
 
+# Prioritized Gemini models (tried in order on failure)
+GEMINI_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemini-2.5-flash-lite",
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-2.5-flash",
+    "gemini-4-hydrogen",
+]
+
+
+def _clean_json_response(raw: str) -> str:
+    """Strip markdown code fences from a Gemini JSON response."""
+    raw = raw.strip()
+    if raw.startswith("```"):
+        lines = raw.split("\n")
+        if lines[0].startswith("```"):
+            lines = lines[1:]
+        if lines and lines[-1].startswith("```"):
+            lines = lines[:-1]
+        raw = "\n".join(lines)
+    if raw.startswith("json\n"):
+        raw = raw[5:]
+    return raw.strip()
+
+
+def _generate_with_fallback(prompt: str, task_name: str = "Gemini request") -> Tuple[str, str]:
+    """
+    Call Gemini generate_content using GEMINI_MODELS in priority order.
+    Returns (response_text, model_used) or raises RuntimeError if all models fail.
+    """
+    errors = []
+    for model_name in GEMINI_MODELS:
+        try:
+            response = client.models.generate_content(
+                model=model_name,
+                contents=prompt,
+            )
+            text = (response.text or "").strip()
+            if not text:
+                raise ValueError("Empty response text")
+            return text, model_name
+        except Exception as e:
+            LOG.warning(f"[{task_name}] Model '{model_name}' failed: {e}")
+            errors.append(f"{model_name}: {e}")
+    raise RuntimeError(f"All Gemini models failed for {task_name}. Last error: {errors[-1] if errors else 'unknown'}")
+
 async def evaluate_batch_safety(posts: List[str]) -> List[bool]:
     if not posts:
         return []
@@ -45,20 +93,8 @@ async def evaluate_batch_safety(posts: List[str]) -> List[bool]:
             {{"id": 0, "is_safe": true or false, "reason": "reason if false, else empty"}}
         ]
         """
-        response = client.models.generate_content(
-            model="gemini-3.1-flash-lite-preview",
-            contents=prompt,
-        )
-        raw = response.text.strip()
-        if raw.startswith("```"):
-            lines = raw.split("\n")
-            if lines[0].startswith("```"):
-                lines = lines[1:]
-            if lines[-1].startswith("```"):
-                lines = lines[:-1]
-            raw = "\n".join(lines)
-        if raw.startswith("json\n"):
-            raw = raw[5:]
+        raw_text, model_used = _generate_with_fallback(prompt, task_name="evaluate_batch_safety")
+        raw = _clean_json_response(raw_text)
         
         data = json.loads(raw)
         safety_map = {item.get("id"): item.get("is_safe", False) for item in data}
@@ -193,23 +229,9 @@ async def generate_posts_batch(text, override_role=None, last_had_promo: bool = 
             controversial angles, 70-89 for solid relatable content, below 70 for safer posts.
             """
 
-            response = client.models.generate_content(
-                model="gemini-3.1-flash-lite-preview",
-                contents=prompt,
-            )
-
-            raw = response.text.strip()
-
-            # Clean markdown if Gemini adds ```
-            if raw.startswith("```"):
-                lines = raw.split("\n")
-                if lines[0].startswith("```"):
-                    lines = lines[1:]
-                if lines[-1].startswith("```"):
-                    lines = lines[:-1]
-                raw = "\n".join(lines)
-            if raw.startswith("json\n"):
-                raw = raw[5:]
+            raw_text, model_used = _generate_with_fallback(prompt, task_name="generate_posts_batch")
+            LOG.info(f"Generated batch using model '{model_used}'.")
+            raw = _clean_json_response(raw_text)
 
             data = json.loads(raw)
             
@@ -304,23 +326,8 @@ async def evaluate_comment_for_reply(comment_text: str, override_role=None, pare
             }}
             """
 
-            response = client.models.generate_content(
-                model="gemini-3.1-flash-lite-preview",
-                contents=prompt,
-            )
-
-            raw = response.text.strip()
-            if raw.startswith("```"):
-                lines = raw.split("\n")
-                if lines[0].startswith("```"):
-                    lines = lines[1:]
-                if lines[-1].startswith("```"):
-                    lines = lines[:-1]
-                raw = "\n".join(lines)
-            
-            # Clean up potential "json" prefix inside block
-            if raw.startswith("json\n"):
-                raw = raw[5:]
+            raw_text, _ = _generate_with_fallback(prompt, task_name="evaluate_comment_for_reply")
+            raw = _clean_json_response(raw_text)
 
             data = json.loads(raw)
             return data

@@ -80,6 +80,8 @@ async def main(bot_name: str, role_desc: str = None, creds_file: str = None,
     except Exception as e:
         LOG.warning(f"Performance log refresh skipped: {e}")
 
+    from discord_notifier import send_discord_embed
+
     # 1. ALWAYS run the auto-reply engine every time the script wakes up
     from api import handle_auto_replies
     try:
@@ -87,6 +89,12 @@ async def main(bot_name: str, role_desc: str = None, creds_file: str = None,
     except Exception as e:
         LOG.error(f"Error during auto-reply check: {e}")
         me_data, last_check_time = {}, time.time()
+        send_discord_embed(
+            title="⚠️ Auto-Reply Check Failed",
+            description=f"Encountered an error during auto-reply check for `{bot_name}`.\n\n**Error:** {e}",
+            color=0xe74c3c,
+            username=os.getenv(f"{bot_name.upper()}_NAME", bot_name),
+        )
 
     # 1b. Run cross-amplification engine if we are Account 1 (Solvikz)
     if bot_name == "account1":
@@ -103,6 +111,12 @@ async def main(bot_name: str, role_desc: str = None, creds_file: str = None,
                 await handle_cross_amplification(sol_role)
         except Exception as e:
             LOG.error(f"Error during cross-amplification check: {e}")
+            send_discord_embed(
+                title="⚠️ Cross-Amplification Failed",
+                description=f"Encountered an error during cross-amplification for `{bot_name}`.\n\n**Error:** {e}",
+                color=0xe74c3c,
+                username=os.getenv(f"{bot_name.upper()}_NAME", bot_name),
+            )
         
     current_time = time.time()
     last_posted_time = await load_last_posted_time(bot_name)
@@ -114,25 +128,34 @@ async def main(bot_name: str, role_desc: str = None, creds_file: str = None,
         sys.exit(0)
 
     from fetcher import peek_next_post, remove_post
-    
-    if not await posts_exist(bot_name):
-        LOG.info("Generating a new batch of posts...")
-        data_log = await load_last_posted_time(bot_name)
-        last_had_promo = data_log.get("last_posted_was_promo", False)
-        batch = await generate_posts_batch("Make a batch", role_desc, last_had_promo=last_had_promo, bot_name=bot_name)
-        await save_batch(bot_name, batch)
 
     post_data = await peek_next_post(bot_name)
     if post_data is None:
-        LOG.info("Generating a new batch of posts...")
+        LOG.info("Post queue empty or missing. Generating a new batch of posts...")
         data_log = await load_last_posted_time(bot_name)
         last_had_promo = data_log.get("last_posted_was_promo", False)
         batch = await generate_posts_batch("Make a batch", role_desc, last_had_promo=last_had_promo, bot_name=bot_name)
         await save_batch(bot_name, batch)
         post_data = await peek_next_post(bot_name)
-    
+
     if post_data is None:
         LOG.error(f"Failed to get or generate posts for {bot_name}.")
+        display_name = os.getenv(f"{bot_name.upper()}_NAME", bot_name)
+        bot_username = me_data.get("username") or display_name
+        send_discord_embed(
+            title="⚠️ Post Generation Failed",
+            description=(
+                f"Failed to generate a new batch of posts for `{bot_name}` across all configured Gemini models.\n\n"
+                "*Note: The bot will retry automatically on the next scheduled run.*"
+            ),
+            fields=[
+                {"name": "Bot Account", "value": display_name, "inline": True},
+                {"name": "Internal ID", "value": bot_name, "inline": True},
+            ],
+            color=0xe74c3c,
+            username=bot_username,
+            avatar_url=me_data.get("threads_profile_picture_url"),
+        )
         return
 
     post_text, reach, is_promo = post_data
@@ -147,8 +170,6 @@ async def main(bot_name: str, role_desc: str = None, creds_file: str = None,
     # Calculate a random delay based on settings, then guard against the dead zone
     random_delay = random.randint(int(min_gap * 3600), int(max_gap * 3600))
     new_next_post_time = adjust_for_dead_hours(current_time + random_delay)
-    
-    from discord_notifier import send_discord_embed
 
     if approval_mode:
         LOG.info(f"Approval Mode is ON. Moving post to pending for {bot_name}.")

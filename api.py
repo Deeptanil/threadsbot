@@ -345,6 +345,17 @@ async def process_replies_recursive(media_id, bot_name, bot_username, bot_avatar
                         LOG.warning(f"Comment {reply_id} failed evaluation 3 times. Skipping.")
                         newly_replied.append(reply_id)
                         failed_attempts.pop(reply_id, None)
+                        from discord_notifier import send_discord_embed
+                        send_discord_embed(
+                            title="⚠️ Comment Evaluation Failed",
+                            description=f"Skipped comment from @{username} after 3 failed Gemini evaluation attempts.",
+                            fields=[
+                                {"name": "Comment", "value": text[:200] + "..." if len(text) > 200 else text, "inline": False},
+                            ],
+                            color=0xe67e22,
+                            username=bot_username or os.getenv(f"{bot_name.upper()}_NAME", bot_name),
+                            avatar_url=bot_avatar_url,
+                        )
                 else:
                     if evaluation.get("needs_review"):
                         LOG.warning(f"Comment from @{username} flagged for human review.")
