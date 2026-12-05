@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "17986837872072963",
-      "text": "everyone claims they dress for comfort until they find that one piece that makes them feel untouchable. then comfort goes out the window.",
-      "posted_at": 1791081934.4130456,
-      "views": 68,
-      "replies": 0,
-      "likes": 0,
-      "reposts": 0,
-      "last_fetched": 1791683278.362085
-    },
-    {
       "id": "18249132502309516",
       "text": "the thrift store hunt is a personality trait. \n\nyou either love the dirt or you hate the process.",
       "posted_at": 1791103916.8470504,
@@ -999,6 +989,16 @@
       "likes": 0,
       "reposts": 0,
       "last_fetched": 1794628163.7107553
+    },
+    {
+      "id": "18138127744680515",
+      "text": "carrying a heavy bag every day just to look cool versus giving in and using a backpack.\n\nlet\u2019s hear your excuse.",
+      "posted_at": 1796494290.6113303,
+      "views": null,
+      "replies": null,
+      "likes": null,
+      "reposts": null,
+      "last_fetched": null
     }
   ]
 }
