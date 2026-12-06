@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "18216300817358630",
-      "text": "most people buy shoes for the aesthetic.\n\nif you can\u2019t walk five miles in them comfortably, they\u2019re just expensive paperweights for your closet.",
-      "posted_at": 1791008628.1649878,
-      "views": 215,
-      "replies": 0,
-      "likes": 0,
-      "reposts": 0,
-      "last_fetched": 1791600011.242288
-    },
-    {
       "id": "18021980027872392",
       "text": "we experimented with a raw hem on a prototype today.\n\nit looks unfinished. i think that might be exactly why i like it.",
       "posted_at": 1791040543.1175022,
@@ -984,16 +974,26 @@
       "id": "18114409088462316",
       "text": "silver chains or no jewelry at all.\n\nyou can only choose one.",
       "posted_at": 1796490228.3065367,
-      "views": 11,
-      "replies": 0,
-      "likes": 0,
+      "views": 16,
+      "replies": 1,
+      "likes": 1,
       "reposts": 0,
-      "last_fetched": 1796529107.8996181
+      "last_fetched": 1796560861.6076863
     },
     {
       "id": "18115487753224075",
       "text": "there is a very specific type of exhaustion that comes from scrolling through five pages of text printed across the back of a black t-shirt.",
       "posted_at": 1796529123.214302,
+      "views": 142,
+      "replies": 0,
+      "likes": 0,
+      "reposts": 0,
+      "last_fetched": 1796560861.6076863
+    },
+    {
+      "id": "18128130640936540",
+      "text": "the guys who wear an oversized hoodie to a nice restaurant aren't making a statement. they're just cold.",
+      "posted_at": 1796560886.124349,
       "views": null,
       "replies": null,
       "likes": null,
