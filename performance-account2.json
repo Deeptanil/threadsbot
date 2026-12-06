@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "17959802184227212",
-      "text": "there are two types of people: those who know exactly what they\u2019re wearing tomorrow, and those who are currently panicking.",
-      "posted_at": 1791125134.0032933,
-      "views": 43,
-      "replies": 0,
-      "likes": 0,
-      "reposts": 0,
-      "last_fetched": 1791705175.9507756
-    },
-    {
       "id": "18059994449716544",
       "text": "if you have to adjust your top every thirty seconds, it isn't an outfit, it's a part-time job.",
       "posted_at": 1791150797.9416938,
@@ -988,12 +978,22 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1796543368.9143584
+      "last_fetched": 1796575198.0468018
     },
     {
       "id": "17982191280157486",
       "text": "people who keep the cardboard hangers that come with online orders.\n\nwho hurt you.",
       "posted_at": 1796543384.4978318,
+      "views": 10,
+      "replies": 0,
+      "likes": 0,
+      "reposts": 0,
+      "last_fetched": 1796575198.0468018
+    },
+    {
+      "id": "18132140053647142",
+      "text": "the psychological damage of buying a dry clean only piece.\n\nyou will literally avoid wearing it just to postpone the inevitable chore.",
+      "posted_at": 1796575210.66672,
       "views": null,
       "replies": null,
       "likes": null,
