@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "18249132502309516",
-      "text": "the thrift store hunt is a personality trait. \n\nyou either love the dirt or you hate the process.",
-      "posted_at": 1791103916.8470504,
-      "views": 207,
-      "replies": 0,
-      "likes": 1,
-      "reposts": 0,
-      "last_fetched": 1791705175.9507756
-    },
-    {
       "id": "17959802184227212",
       "text": "there are two types of people: those who know exactly what they\u2019re wearing tomorrow, and those who are currently panicking.",
       "posted_at": 1791125134.0032933,
@@ -998,7 +988,17 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1796516146.4879498
+      "last_fetched": 1796543368.9143584
+    },
+    {
+      "id": "17982191280157486",
+      "text": "people who keep the cardboard hangers that come with online orders.\n\nwho hurt you.",
+      "posted_at": 1796543384.4978318,
+      "views": null,
+      "replies": null,
+      "likes": null,
+      "reposts": null,
+      "last_fetched": null
     }
   ]
 }
