@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "18021980027872392",
-      "text": "we experimented with a raw hem on a prototype today.\n\nit looks unfinished. i think that might be exactly why i like it.",
-      "posted_at": 1791040543.1175022,
-      "views": 16,
-      "replies": 0,
-      "likes": 0,
-      "reposts": 0,
-      "last_fetched": 1791645300.9713433
-    },
-    {
       "id": "18117591065287909",
       "text": "that feeling when you find a piece you love, buy it in every available color, and never shop for that item again.\n\nthat's peak efficiency.",
       "posted_at": 1791092653.0741343,
@@ -978,7 +968,7 @@
       "replies": 1,
       "likes": 1,
       "reposts": 0,
-      "last_fetched": 1796560861.6076863
+      "last_fetched": 1796590696.304284
     },
     {
       "id": "18115487753224075",
@@ -988,12 +978,22 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1796560861.6076863
+      "last_fetched": 1796590696.304284
     },
     {
       "id": "18128130640936540",
       "text": "the guys who wear an oversized hoodie to a nice restaurant aren't making a statement. they're just cold.",
       "posted_at": 1796560886.124349,
+      "views": 199,
+      "replies": 0,
+      "likes": 0,
+      "reposts": 0,
+      "last_fetched": 1796590696.304284
+    },
+    {
+      "id": "17958617160335108",
+      "text": "spent two days arguing with the pattern maker over a half-centimetre drop in the shoulder seam.\n\nnobody will ever notice it. except me.",
+      "posted_at": 1796590720.2379794,
       "views": null,
       "replies": null,
       "likes": null,
