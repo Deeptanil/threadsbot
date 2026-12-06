@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "17971013745189847",
-      "text": "there are two types of people: those who delete their browser history and liars.",
-      "posted_at": 1791703583.8251307,
-      "views": 77,
-      "replies": 0,
-      "likes": 0,
-      "reposts": 0,
-      "last_fetched": 1792298980.2814865
-    },
-    {
       "id": "18123989488915415",
       "text": "using an umbrella when it\u2019s drizzling is just an ego thing. get wet like the rest of us.",
       "posted_at": 1791728165.1081088,
@@ -984,16 +974,26 @@
       "id": "18130247509676295",
       "text": "putting ketchup on dal chawal should legally be classified as a felony.",
       "posted_at": 1796474778.3610651,
-      "views": 511,
+      "views": 518,
       "replies": 0,
       "likes": 1,
       "reposts": 0,
-      "last_fetched": 1796504415.6978493
+      "last_fetched": 1796522891.3805048
     },
     {
       "id": "18454073530130084",
       "text": "nap in the afternoon vs night sleep.\n\none of these ruins your entire life.",
       "posted_at": 1796504438.3922973,
+      "views": 51,
+      "replies": 0,
+      "likes": 0,
+      "reposts": 0,
+      "last_fetched": 1796522891.3805048
+    },
+    {
+      "id": "18122520212320465",
+      "text": "people who narrate their entire day over voice notes need to be studied by scientists.",
+      "posted_at": 1796522912.466249,
       "views": null,
       "replies": null,
       "likes": null,
