@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "18098262578114755",
-      "text": "i don't trust people who don't have a 'go-to' song for when they're stressed.",
-      "posted_at": 1791865675.4934452,
-      "views": 205,
-      "replies": 7,
-      "likes": 1,
-      "reposts": 0,
-      "last_fetched": 1792459658.6860216
-    },
-    {
       "id": "17894172156429344",
       "text": "unpopular opinion: walking to the fridge at 2am counts as a workout.",
       "posted_at": 1791892932.4510674,
@@ -928,7 +918,7 @@
       "replies": 0,
       "likes": 1,
       "reposts": 0,
-      "last_fetched": 1796716616.251815
+      "last_fetched": 1796759832.4831285
     },
     {
       "id": "18454073530130084",
@@ -938,7 +928,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1796716616.251815
+      "last_fetched": 1796759832.4831285
     },
     {
       "id": "18122520212320465",
@@ -948,7 +938,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1796716616.251815
+      "last_fetched": 1796759832.4831285
     },
     {
       "id": "18109824020199378",
@@ -958,7 +948,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1796716616.251815
+      "last_fetched": 1796759832.4831285
     },
     {
       "id": "17994164327868749",
@@ -968,32 +958,42 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1796716616.251815
+      "last_fetched": 1796759832.4831285
     },
     {
       "id": "18430181446155505",
       "text": "ironing clothes vs wearing them slightly wrinkled. \n\none is for people with too much time.",
       "posted_at": 1796634694.4104762,
-      "views": 501,
+      "views": 503,
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1796716616.251815
+      "last_fetched": 1796759832.4831285
     },
     {
       "id": "18153747616578855",
       "text": "putting pineapple on pizza is fine actually. \n\nyou guys just hate joy.",
       "posted_at": 1796683679.104492,
-      "views": 291,
-      "replies": 2,
+      "views": 323,
+      "replies": 3,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1796716616.251815
+      "last_fetched": 1796759832.4831285
     },
     {
       "id": "18110537453201469",
       "text": "why do we pretend that listening to voice notes over 30 seconds is normal behavior",
       "posted_at": 1796716644.3981907,
+      "views": 238,
+      "replies": 0,
+      "likes": 0,
+      "reposts": 0,
+      "last_fetched": 1796759832.4831285
+    },
+    {
+      "id": "18659566315063399",
+      "text": "people who leave 47 unread chats on whatsapp are living in a psychological thriller.",
+      "posted_at": 1796759857.466617,
       "views": null,
       "replies": null,
       "likes": null,
