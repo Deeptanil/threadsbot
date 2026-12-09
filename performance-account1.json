@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "17894172156429344",
-      "text": "unpopular opinion: walking to the fridge at 2am counts as a workout.",
-      "posted_at": 1791892932.4510674,
-      "views": 475,
-      "replies": 3,
-      "likes": 3,
-      "reposts": 0,
-      "last_fetched": 1792497207.9832137
-    },
-    {
       "id": "18113769779608573",
       "text": "biryani without aloo is just spicy rice.\n\ni said what i said.",
       "posted_at": 1791918895.158069,
@@ -918,7 +908,7 @@
       "replies": 0,
       "likes": 1,
       "reposts": 0,
-      "last_fetched": 1796759832.4831285
+      "last_fetched": 1796790545.9626346
     },
     {
       "id": "18454073530130084",
@@ -928,7 +918,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1796759832.4831285
+      "last_fetched": 1796790545.9626346
     },
     {
       "id": "18122520212320465",
@@ -938,7 +928,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1796759832.4831285
+      "last_fetched": 1796790545.9626346
     },
     {
       "id": "18109824020199378",
@@ -948,7 +938,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1796759832.4831285
+      "last_fetched": 1796790545.9626346
     },
     {
       "id": "17994164327868749",
@@ -958,7 +948,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1796759832.4831285
+      "last_fetched": 1796790545.9626346
     },
     {
       "id": "18430181446155505",
@@ -968,32 +958,42 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1796759832.4831285
+      "last_fetched": 1796790545.9626346
     },
     {
       "id": "18153747616578855",
       "text": "putting pineapple on pizza is fine actually. \n\nyou guys just hate joy.",
       "posted_at": 1796683679.104492,
-      "views": 323,
+      "views": 327,
       "replies": 3,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1796759832.4831285
+      "last_fetched": 1796790545.9626346
     },
     {
       "id": "18110537453201469",
       "text": "why do we pretend that listening to voice notes over 30 seconds is normal behavior",
       "posted_at": 1796716644.3981907,
-      "views": 238,
+      "views": 240,
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1796759832.4831285
+      "last_fetched": 1796790545.9626346
     },
     {
       "id": "18659566315063399",
       "text": "people who leave 47 unread chats on whatsapp are living in a psychological thriller.",
       "posted_at": 1796759857.466617,
+      "views": 8,
+      "replies": 0,
+      "likes": 0,
+      "reposts": 0,
+      "last_fetched": 1796790545.9626346
+    },
+    {
+      "id": "18109741463205989",
+      "text": "the grocery bag handle cutting off circulation to your fingers builds character.",
+      "posted_at": 1796790568.968179,
       "views": null,
       "replies": null,
       "likes": null,
