@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "18415555897081608",
-      "text": "if your room isn't slightly messy, i automatically assume you're hiding something.",
-      "posted_at": 1792114338.5646281,
-      "views": 58,
-      "replies": 0,
-      "likes": 1,
-      "reposts": 0,
-      "last_fetched": 1792711134.8609543
-    },
-    {
       "id": "17900836863387052",
       "text": "sweet tea is just sugar water for people who refuse to grow up.",
       "posted_at": 1792150946.9332979,
@@ -898,7 +888,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797268536.928469
+      "last_fetched": 1797340933.3922157
     },
     {
       "id": "18109741463205989",
@@ -908,7 +898,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797268536.928469
+      "last_fetched": 1797340933.3922157
     },
     {
       "id": "18103596080542835",
@@ -918,7 +908,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797268536.928469
+      "last_fetched": 1797340933.3922157
     },
     {
       "id": "18116915882177622",
@@ -928,7 +918,7 @@
       "replies": 13,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797268536.928469
+      "last_fetched": 1797340933.3922157
     },
     {
       "id": "18146983627612467",
@@ -938,7 +928,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797268536.928469
+      "last_fetched": 1797340933.3922157
     },
     {
       "id": "18128935612692439",
@@ -948,7 +938,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797268536.928469
+      "last_fetched": 1797340933.3922157
     },
     {
       "id": "17878162566636955",
@@ -958,7 +948,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797268536.928469
+      "last_fetched": 1797340933.3922157
     },
     {
       "id": "17916860382579151",
@@ -968,7 +958,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797268536.928469
+      "last_fetched": 1797340933.3922157
     },
     {
       "id": "18155944789550671",
@@ -978,22 +968,32 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797268536.928469
+      "last_fetched": 1797340933.3922157
     },
     {
       "id": "17884895388553239",
       "text": "people who use speakerphone in public places need to be legally muted.",
       "posted_at": 1797213819.1652613,
-      "views": 819,
-      "replies": 2,
+      "views": 845,
+      "replies": 4,
       "likes": 6,
       "reposts": 0,
-      "last_fetched": 1797268536.928469
+      "last_fetched": 1797340933.3922157
     },
     {
       "id": "18122420464996758",
       "text": "my alarm goes off at 7am just so i can panic for ten minutes before turning it off.",
       "posted_at": 1797268599.5273533,
+      "views": 181,
+      "replies": 0,
+      "likes": 0,
+      "reposts": 0,
+      "last_fetched": 1797340933.3922157
+    },
+    {
+      "id": "18006862148808390",
+      "text": "lights on vs lights off while sleeping.\n\none of these means you are hiding from your own thoughts.",
+      "posted_at": 1797340960.3941646,
       "views": null,
       "replies": null,
       "likes": null,
