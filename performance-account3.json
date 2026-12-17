@@ -898,7 +898,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797450030.9389338
+      "last_fetched": 1797469668.4360006
     },
     {
       "id": "17959772229343787",
@@ -908,7 +908,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797450030.9389338
+      "last_fetched": 1797469668.4360006
     },
     {
       "id": "18085520069424860",
@@ -918,7 +918,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797450030.9389338
+      "last_fetched": 1797469668.4360006
     },
     {
       "id": "18086077310443997",
@@ -928,7 +928,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797450030.9389338
+      "last_fetched": 1797469668.4360006
     },
     {
       "id": "18511245808102716",
@@ -938,7 +938,7 @@
       "replies": 0,
       "likes": 1,
       "reposts": 0,
-      "last_fetched": 1797450030.9389338
+      "last_fetched": 1797469668.4360006
     },
     {
       "id": "18106604672404086",
@@ -948,7 +948,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797450030.9389338
+      "last_fetched": 1797469668.4360006
     },
     {
       "id": "18027540800706803",
@@ -958,47 +958,47 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797450030.9389338
+      "last_fetched": 1797469668.4360006
     },
     {
       "id": "18028313378938598",
       "text": "we threw out an entire batch of labels because the font weight was off by a fraction of a millimeter.\n\nit felt insane at the time.",
       "posted_at": 1797302020.3779826,
-      "views": 21,
+      "views": 22,
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797450030.9389338
+      "last_fetched": 1797469668.4360006
     },
     {
       "id": "18021808709747760",
       "text": "the guy who checks the weather three times just to figure out which jacket works.\n\nwe all know him.",
       "posted_at": 1797372238.481483,
-      "views": 52,
-      "replies": 0,
+      "views": 57,
+      "replies": 1,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797450030.9389338
+      "last_fetched": 1797469668.4360006
     },
     {
       "id": "18434769262148551",
       "text": "the panic of realizing you forgot your headphones halfway through your commute.",
       "posted_at": 1797414423.0382714,
-      "views": 76,
+      "views": 78,
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797450030.9389338
+      "last_fetched": 1797469668.4360006
     },
     {
       "id": "17966810682259359",
       "text": "the guy who washes every single new piece of clothing the second he gets home versus the guy who wears it straight out of the box.\n\nwhich one are you.",
       "posted_at": 1797450064.5696793,
-      "views": null,
-      "replies": null,
-      "likes": null,
-      "reposts": null,
-      "last_fetched": null
+      "views": 9,
+      "replies": 0,
+      "likes": 0,
+      "reposts": 0,
+      "last_fetched": 1797469668.4360006
     }
   ]
 }
