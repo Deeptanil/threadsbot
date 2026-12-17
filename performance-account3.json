@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "18136521976647589",
-      "text": "the most overrated item in menswear is the tailored blazer.\n\nmost guys look like they\u2019re wearing a costume, not an outfit.",
-      "posted_at": 1791645330.0079143,
-      "views": 257,
-      "replies": 4,
-      "likes": 0,
-      "reposts": 0,
-      "last_fetched": 1792239770.5087101
-    },
-    {
       "id": "18117280861988177",
       "text": "the guy who buys sneakers solely for the gym vs the guy who wears them until the soles dissolve.\n\nwhich one are you.",
       "posted_at": 1791703120.1861327,
@@ -898,7 +888,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797469668.4360006
+      "last_fetched": 1797491378.847325
     },
     {
       "id": "17959772229343787",
@@ -908,7 +898,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797469668.4360006
+      "last_fetched": 1797491378.847325
     },
     {
       "id": "18085520069424860",
@@ -918,7 +908,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797469668.4360006
+      "last_fetched": 1797491378.847325
     },
     {
       "id": "18086077310443997",
@@ -928,7 +918,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797469668.4360006
+      "last_fetched": 1797491378.847325
     },
     {
       "id": "18511245808102716",
@@ -938,7 +928,7 @@
       "replies": 0,
       "likes": 1,
       "reposts": 0,
-      "last_fetched": 1797469668.4360006
+      "last_fetched": 1797491378.847325
     },
     {
       "id": "18106604672404086",
@@ -948,7 +938,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797469668.4360006
+      "last_fetched": 1797491378.847325
     },
     {
       "id": "18027540800706803",
@@ -958,7 +948,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797469668.4360006
+      "last_fetched": 1797491378.847325
     },
     {
       "id": "18028313378938598",
@@ -968,17 +958,17 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797469668.4360006
+      "last_fetched": 1797491378.847325
     },
     {
       "id": "18021808709747760",
       "text": "the guy who checks the weather three times just to figure out which jacket works.\n\nwe all know him.",
       "posted_at": 1797372238.481483,
-      "views": 57,
-      "replies": 1,
+      "views": 58,
+      "replies": 2,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797469668.4360006
+      "last_fetched": 1797491378.847325
     },
     {
       "id": "18434769262148551",
@@ -988,7 +978,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797469668.4360006
+      "last_fetched": 1797491378.847325
     },
     {
       "id": "17966810682259359",
@@ -998,7 +988,17 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797469668.4360006
+      "last_fetched": 1797491378.847325
+    },
+    {
+      "id": "18181802401453813",
+      "text": "the obsession with branding on clothes is just insecurity disguised as loyalty to a corporation.",
+      "posted_at": 1797491398.7511125,
+      "views": null,
+      "replies": null,
+      "likes": null,
+      "reposts": null,
+      "last_fetched": null
     }
   ]
 }
