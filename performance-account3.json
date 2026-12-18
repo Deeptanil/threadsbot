@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "18157319422538404",
-      "text": "we removed the neck label on the new collection. it took longer to source a heat-press machine than to design the shirt.\n\nitchy necks are a design failure.",
-      "posted_at": 1791744592.4353027,
-      "views": 36,
-      "replies": 0,
-      "likes": 0,
-      "reposts": 0,
-      "last_fetched": 1792341337.3288753
-    },
-    {
       "id": "17974613718148911",
       "text": "buying boots just to keep them clean is a strange way to spend money.\n\nif you aren't scuffing them, you aren't using them.",
       "posted_at": 1791769332.3013144,
@@ -888,7 +878,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797558547.6195047
+      "last_fetched": 1797578419.6636057
     },
     {
       "id": "18086077310443997",
@@ -898,7 +888,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797558547.6195047
+      "last_fetched": 1797578419.6636057
     },
     {
       "id": "18511245808102716",
@@ -908,7 +898,7 @@
       "replies": 0,
       "likes": 1,
       "reposts": 0,
-      "last_fetched": 1797558547.6195047
+      "last_fetched": 1797578419.6636057
     },
     {
       "id": "18106604672404086",
@@ -918,7 +908,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797558547.6195047
+      "last_fetched": 1797578419.6636057
     },
     {
       "id": "18027540800706803",
@@ -928,7 +918,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797558547.6195047
+      "last_fetched": 1797578419.6636057
     },
     {
       "id": "18028313378938598",
@@ -938,7 +928,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797558547.6195047
+      "last_fetched": 1797578419.6636057
     },
     {
       "id": "18021808709747760",
@@ -948,7 +938,7 @@
       "replies": 2,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797558547.6195047
+      "last_fetched": 1797578419.6636057
     },
     {
       "id": "18434769262148551",
@@ -958,7 +948,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797558547.6195047
+      "last_fetched": 1797578419.6636057
     },
     {
       "id": "17966810682259359",
@@ -968,7 +958,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797558547.6195047
+      "last_fetched": 1797578419.6636057
     },
     {
       "id": "18181802401453813",
@@ -978,17 +968,17 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797558547.6195047
+      "last_fetched": 1797578419.6636057
     },
     {
       "id": "18364046941171822",
       "text": "we tried using a heavier ribbing on the collar of the new batch. hated how it sat after two wears and scrapped the whole lot.",
       "posted_at": 1797516955.6681595,
-      "views": 266,
+      "views": 270,
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797558547.6195047
+      "last_fetched": 1797578419.6636057
     },
     {
       "id": "18205399123379169",
@@ -998,7 +988,17 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797558547.6195047
+      "last_fetched": 1797578419.6636057
+    },
+    {
+      "id": "17977047162197101",
+      "text": "there is a very specific kind of silence in a room when you realize your favorite shirt shrank in the wash.",
+      "posted_at": 1797578445.264778,
+      "views": null,
+      "replies": null,
+      "likes": null,
+      "reposts": null,
+      "last_fetched": null
     }
   ]
 }
