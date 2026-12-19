@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "18133774171579830",
-      "text": "i spent two hours debating whether the side seams should sit forward or back.\n\nmy friends think i\u2019m insane, but the fit is perfect now.",
-      "posted_at": 1791891646.477468,
-      "views": 285,
-      "replies": 0,
-      "likes": 0,
-      "reposts": 0,
-      "last_fetched": 1792478547.2429585
-    },
-    {
       "id": "18105306557111357",
       "text": "the guy who wears sunglasses inside a dimly lit coffee shop.\n\nconfident or just hiding?",
       "posted_at": 1791916246.71856,
@@ -858,7 +848,7 @@
       "replies": 0,
       "likes": 1,
       "reposts": 0,
-      "last_fetched": 1797700855.7784853
+      "last_fetched": 1797711644.7247074
     },
     {
       "id": "18106604672404086",
@@ -868,7 +858,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797700855.7784853
+      "last_fetched": 1797711644.7247074
     },
     {
       "id": "18027540800706803",
@@ -878,7 +868,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797700855.7784853
+      "last_fetched": 1797711644.7247074
     },
     {
       "id": "18028313378938598",
@@ -888,7 +878,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797700855.7784853
+      "last_fetched": 1797711644.7247074
     },
     {
       "id": "18021808709747760",
@@ -898,7 +888,7 @@
       "replies": 2,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797700855.7784853
+      "last_fetched": 1797711644.7247074
     },
     {
       "id": "18434769262148551",
@@ -908,7 +898,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797700855.7784853
+      "last_fetched": 1797711644.7247074
     },
     {
       "id": "17966810682259359",
@@ -918,7 +908,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797700855.7784853
+      "last_fetched": 1797711644.7247074
     },
     {
       "id": "18181802401453813",
@@ -928,7 +918,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797700855.7784853
+      "last_fetched": 1797711644.7247074
     },
     {
       "id": "18364046941171822",
@@ -938,7 +928,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797700855.7784853
+      "last_fetched": 1797711644.7247074
     },
     {
       "id": "18205399123379169",
@@ -948,7 +938,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797700855.7784853
+      "last_fetched": 1797711644.7247074
     },
     {
       "id": "17977047162197101",
@@ -958,7 +948,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797700855.7784853
+      "last_fetched": 1797711644.7247074
     },
     {
       "id": "18086727077440561",
@@ -968,7 +958,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797700855.7784853
+      "last_fetched": 1797711644.7247074
     },
     {
       "id": "18100357418705075",
@@ -978,17 +968,17 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797700855.7784853
+      "last_fetched": 1797711644.7247074
     },
     {
       "id": "17934604356181937",
       "text": "the subtle confidence of someone who has worn the exact same silhouette for five years and somehow never looks dated.",
       "posted_at": 1797663287.1807392,
-      "views": 222,
+      "views": 224,
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797700855.7784853
+      "last_fetched": 1797711644.7247074
     },
     {
       "id": "18105522635426489",
@@ -998,7 +988,17 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1797700855.7784853
+      "last_fetched": 1797711644.7247074
+    },
+    {
+      "id": "17891852178625331",
+      "text": "we debated for weeks on whether or not to include a side seam tag.\n\nit felt like a compromise, so we cut it entirely.",
+      "posted_at": 1797711676.4537876,
+      "views": null,
+      "replies": null,
+      "likes": null,
+      "reposts": null,
+      "last_fetched": null
     }
   ]
 }
