@@ -1,4 +1,4 @@
-# Autonomous Threads AI Bot
+![threadsbot](.github/social-preview.png)
 
 > **Note:** This project began as a fork of [jiri-otoupal/threadsBot](https://github.com/jiri-otoupal/threadsBot). It has since been heavily re-engineered into a fully autonomous, serverless social media engine. Huge thanks to the original author for the foundational architecture!
 
