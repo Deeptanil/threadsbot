@@ -1,0 +1,22 @@
+name: Validate Settings Schema
+
+on:
+  push:
+    paths:
+      - 'settings.json'
+      - 'settings.schema.json'
+  pull_request:
+    paths:
+      - 'settings.json'
+      - 'settings.schema.json'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install check-jsonschema
+      - run: check-jsonschema --schemafile settings.schema.json settings.json
