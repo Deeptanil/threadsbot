@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ThreadsBot Settings",
+  "description": "Configuration schema for autonomous Threads posting accounts and global blocklist.",
+  "type": "object",
+  "required": [
+    "global"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "global": {
+      "type": "object",
+      "required": [
+        "blocklist"
+      ],
+      "properties": {
+        "blocklist": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "patternProperties": {
+    "^account\\d+$": {
+      "type": "object",
+      "required": [
+        "approval_mode",
+        "min_gap_hours",
+        "max_gap_hours"
+      ],
+      "properties": {
+        "approval_mode": {
+          "type": "boolean"
+        },
+        "min_gap_hours": {
+          "type": "number",
+          "minimum": 0.1
+        },
+        "max_gap_hours": {
+          "type": "number",
+          "minimum": 0.1
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}
