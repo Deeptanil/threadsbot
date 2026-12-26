@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "17978903981918726",
-      "text": "you\u2019re either someone who checks the weather three times before picking an outfit, or you\u2019re the person shivering in a crop top because it looked good in the mirror.",
-      "posted_at": 1792471177.642217,
-      "views": 206,
-      "replies": 0,
-      "likes": 0,
-      "reposts": 0,
-      "last_fetched": 1793062422.4522665
-    },
-    {
       "id": "18067406483685545",
       "text": "stop pretending you like 'breathable' fabrics. you just like clothes that don't make you sweat through your day.",
       "posted_at": 1792506704.972827,
@@ -814,11 +804,11 @@
       "id": "18000378357066214",
       "text": "stashing twenty bobby pins at the bottom of your bag like emergency rations and never using a single one.",
       "posted_at": 1797750091.5107815,
-      "views": 5,
+      "views": 6,
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "17980657991938809",
@@ -828,7 +818,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "17922999516535902",
@@ -838,7 +828,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "18039997685668673",
@@ -848,7 +838,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "18122304454812432",
@@ -858,7 +848,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "17981973356937253",
@@ -868,7 +858,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "17921537496498568",
@@ -878,7 +868,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "18236605834323271",
@@ -888,7 +878,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "18102927281105196",
@@ -898,7 +888,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "17905064862654725",
@@ -908,7 +898,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "18174743872428678",
@@ -918,7 +908,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "18091366493320530",
@@ -928,7 +918,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "17930719926205164",
@@ -938,7 +928,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "17912836314606133",
@@ -948,7 +938,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "18365625868265686",
@@ -958,7 +948,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "18144779818777263",
@@ -968,7 +958,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "18121869472819703",
@@ -978,7 +968,7 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "18152479921573740",
@@ -988,12 +978,22 @@
       "replies": 0,
       "likes": 0,
       "reposts": 0,
-      "last_fetched": 1798296648.667429
+      "last_fetched": 1798312943.0652366
     },
     {
       "id": "18133875994883486",
       "text": "half the women who say they only wear vintage are just refusing to admit they hate paying full price for modern tailoring.",
       "posted_at": 1798296679.7526062,
+      "views": 30,
+      "replies": 0,
+      "likes": 0,
+      "reposts": 0,
+      "last_fetched": 1798312943.0652366
+    },
+    {
+      "id": "18129941185708658",
+      "text": "staring at a closet full of clothes and declaring you have nothing to wear while physically holding three sweaters you bought and forgot about.",
+      "posted_at": 1798312969.9835541,
       "views": null,
       "replies": null,
       "likes": null,
