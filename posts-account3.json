@@ -1,4 +1,25 @@
 {
-    "t": 1798356313.4121115,
-    "posts": []
+    "t": 1798515413.1204038,
+    "posts": [
+        {
+            "post": "ironing a collar only to immediately put on a zip-up hoodie and ruin the entire point of the exercise.",
+            "predicted_reach": 92,
+            "is_promo": false
+        },
+        {
+            "post": "leaving the house wearing a jacket that has three inner pockets and refusing to carry a bag all day out of pure stubbornness.",
+            "predicted_reach": 90,
+            "is_promo": false
+        },
+        {
+            "post": "sneakers with zero branding or heavily logoed runners from twenty nineteen.\n\nyou have to pick one for the next three years.",
+            "predicted_reach": 88,
+            "is_promo": false
+        },
+        {
+            "post": "we finally tracked down a cotton mill that still does yarn-dyed stripes instead of surface printing.\n\nthe sample took four months.",
+            "predicted_reach": 85,
+            "is_promo": false
+        }
+    ]
 }
