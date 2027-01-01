@@ -1,4 +1,25 @@
 {
-    "t": 1798664184.6813407,
-    "posts": []
+    "t": 1798827596.7841282,
+    "posts": [
+        {
+            "post": "the guys who wear a black hoodie in forty degree heat and refuse to look uncomfortable.",
+            "predicted_reach": 92,
+            "is_promo": false
+        },
+        {
+            "post": "standing in front of an open closet for five minutes straight holding a coffee mug while your brain refuses to make a single decision.",
+            "predicted_reach": 90,
+            "is_promo": false
+        },
+        {
+            "post": "silver jewelry or matte black finish. \n\nyou can only wear one metal for the rest of your life.",
+            "predicted_reach": 88,
+            "is_promo": false
+        },
+        {
+            "post": "most guys who obsess over rare sneakers end up wearing them three times a year and staring at them in a box.",
+            "predicted_reach": 85,
+            "is_promo": false
+        }
+    ]
 }
